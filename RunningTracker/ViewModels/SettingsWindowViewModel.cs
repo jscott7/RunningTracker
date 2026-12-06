@@ -1,4 +1,5 @@
 ﻿using ReactiveUI;
+using ReactiveUI.Primitives;
 using RunningTracker.Models;
 using System.Reactive;
 using Utilities;
@@ -37,13 +38,13 @@ namespace RunningTracker.ViewModels
         /// Command linked to OK button. Needs to be ReactiveCommand so it can be hooked into Window events.
         /// For example Close
         /// </summary>
-        public ReactiveCommand<Unit, SettingsData?> OkCommand { get; }
+        public ReactiveCommand<RxVoid, SettingsData?> OkCommand { get; }
 
         /// <summary>
         /// Command linked to Cancel button. Needs to be ReactiveCommand so it can be hooked into Window events.
         /// For example Close
         /// </summary>
-        public ReactiveCommand<Unit, SettingsData?> CancelCommand { get; }
+        public ReactiveCommand<RxVoid, SettingsData?> CancelCommand { get; }
 
         public string ApiKey
         {

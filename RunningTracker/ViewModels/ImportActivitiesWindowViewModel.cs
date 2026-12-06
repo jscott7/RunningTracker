@@ -1,4 +1,5 @@
 ﻿using ReactiveUI;
+using ReactiveUI.Primitives;
 using RunningTracker.Models;
 using System.Reactive;
 using System.Threading.Tasks;
@@ -30,17 +31,17 @@ namespace RunningTracker.ViewModels
         /// <summary>
         /// Command linked to OK button. Needs to be ReactiveCommand so it can be hooked into Window events.
         /// </summary>
-        public ReactiveCommand<Unit, ImportedActivitesData?> OkCommand { get; }
+        public ReactiveCommand<RxVoid, ImportedActivitesData?> OkCommand { get; }
       
         /// <summary>
         /// Command linked to Cancel button. Needs to be ReactiveCommand so it can be hooked into Window events.
         /// </summary>
-        public ReactiveCommand<Unit, ImportedActivitesData?> CancelCommand { get; }
+        public ReactiveCommand<RxVoid, ImportedActivitesData?> CancelCommand { get; }
 
         /// <summary>
         /// Command linked to Load Activities button.
         /// </summary>
-        public ReactiveCommand<Unit, string?> LoadActivitiesCommand { get; }
+        public ReactiveCommand<RxVoid, string?> LoadActivitiesCommand { get; }
 
         private async Task<string?> OpenFilePickerAsync()
         {

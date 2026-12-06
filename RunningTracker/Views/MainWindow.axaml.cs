@@ -4,6 +4,7 @@ using ReactiveUI;
 using RunningTracker.Models;
 using RunningTracker.ViewModels;
 using System.Threading.Tasks;
+using ReactiveUI.Binding;
 
 namespace RunningTracker.Views
 {

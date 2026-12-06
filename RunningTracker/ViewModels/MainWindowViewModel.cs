@@ -2,6 +2,7 @@ using MsBox.Avalonia;
 using MsBox.Avalonia.Dto;
 using MsBox.Avalonia.Enums;
 using ReactiveUI;
+using ReactiveUI.Binding;
 using SportTracksXmlReader;
 using System;
 using System.Collections.Generic;
