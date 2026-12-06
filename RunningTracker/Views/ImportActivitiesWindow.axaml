@@ -6,11 +6,12 @@
 		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="RunningTracker.Views.ImportActivitiesWindow"
 		x:DataType="vm:ImportActivitiesWindowViewModel"
-        Title="ImportActivitiesWindow"
+        Title="ImportActivities"
 		TransparencyLevelHint="AcrylicBlur"
 		Background="Transparent"
 		ExtendClientAreaToDecorationsHint="True"
 		Width="400" Height="150"
+		CanResize="False"
 	    WindowStartupLocation="CenterOwner">
 
 	<Design.DataContext>
@@ -27,7 +28,7 @@
 			</ExperimentalAcrylicBorder.Material>
 		</ExperimentalAcrylicBorder>
 		<StackPanel Margin="10">
-			<TextBlock Margin="0 5" Foreground="LightGray">Find Activites</TextBlock>
+			<Separator Opacity="0" Height="10"/>
 			<Button Command="{Binding LoadActivitiesCommand}" Content="Load Activities" Foreground="LightGray"/>
 			<TextBox Watermark="Fit File Path" Text="{Binding FitFilePath}"/>
 			<StackPanel Orientation="Horizontal">
